@@ -1,10 +1,11 @@
+#!/usr/bin/env node
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
 
 const server = new McpServer({
 	name: "gh-versions-mcp",
-	version: "1.0.0",
+	version: "0.1.0",
 });
 
 const listReleasesInputShape = {
