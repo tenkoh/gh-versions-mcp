@@ -1,6 +1,6 @@
 {
 	"name": "gh-versions-mcp",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"type": "module",
 	"description": "An MCP server for LLM agents that retrieves repository version lists and guides agents to choose stable versions. It instructs the agent to weigh stability when newer major versions have only minor updates, optionally recommending the latest version of the previous major release.",
 	"main": "index.js",
@@ -18,8 +18,8 @@
 		"url": "git+https://github.com/tenkoh/gh-versions-mcp.git"
 	},
 	"keywords": [],
-	"author": "",
-	"license": "ISC",
+	"author": "tenkoh",
+	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/tenkoh/gh-versions-mcp/issues"
 	},
