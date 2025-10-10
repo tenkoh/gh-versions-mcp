@@ -4,13 +4,14 @@
 	"type": "module",
 	"description": "An MCP server for LLM agents that retrieves repository version lists and guides agents to choose stable versions. It instructs the agent to weigh stability when newer major versions have only minor updates, optionally recommending the latest version of the previous major release.",
 	"main": "index.js",
-  "bin": {
-    "gh-versions-mcp": "./index.js"
-  },
+	"bin": {
+		"gh-versions-mcp": "./index.js"
+	},
 	"scripts": {
 		"start": "node index.js",
 		"test": "echo \"Error: no test specified\" && exit 1",
-		"format": "biome check --fix"
+		"format": "biome check --fix",
+		"check": "biome check"
 	},
 	"repository": {
 		"type": "git",
