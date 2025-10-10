@@ -36,6 +36,7 @@ server.registerTool(
 			"Fetch up to 20 recent GitHub release tags for the requested <owner>/<repository>.",
 			"After receiving the list, analyze whether the newest major version has accumulated enough patches to be considered stable.",
 			"If the newest major looks immature (few patches or very recent), present both options—using the latest release versus sticking with the latest patch from the previous major—along with reasons to choose each path.",
+			"When both options remain viable, clearly ask the user which path they prefer unless they have opted out of further interaction; otherwise, choose based on stability and explain your reasoning.",
 			"Always mention if the repository has no releases, if pre-releases dominate, or if GitHub returned fewer than 20 entries.",
 			"Cross-check the output before suggesting installation steps or upgrades.",
 		].join(" "),
